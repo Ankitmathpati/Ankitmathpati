@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bidar Wedding Planner | Function Halls & Booking</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow">Inspired by the Bengaluru vendor experience</p>
+        <h1>Bidar City Wedding Venues & Marriage Planning Hub</h1>
+        <p>
+          Discover function halls in Bidar, compare booking criteria, and plan every wedding
+          accessory and event in one place.
+        </p>
+        <a href="#venues" class="cta">Explore Venues</a>
+      </div>
+    </header>
+
+    <main class="container main-grid">
+      <section class="panel" id="filters">
+        <h2>Find the Right Function Hall</h2>
+        <div class="filter-grid">
+          <label>
+            Search by hall/locality
+            <input id="searchInput" type="text" placeholder="e.g. KEB Road, Naubad" />
+          </label>
+          <label>
+            Guest capacity (minimum)
+            <input id="capacityInput" type="range" min="100" max="1500" step="50" value="300" />
+            <span id="capacityValue">300+ guests</span>
+          </label>
+          <label>
+            Max budget per event (₹)
+            <input id="budgetInput" type="number" placeholder="e.g. 250000" min="50000" step="5000" />
+          </label>
+          <label>
+            Venue type
+            <select id="typeInput">
+              <option value="all">All types</option>
+              <option value="Banquet Hall">Banquet Hall</option>
+              <option value="Convention Hall">Convention Hall</option>
+              <option value="Lawn + Hall">Lawn + Hall</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel" id="venues">
+        <div class="panel-heading">
+          <h2>Bidar Function Halls</h2>
+          <p id="resultCount"></p>
+        </div>
+        <div id="venueList" class="card-grid"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Wedding Accessories Checklist</h2>
+        <p>Track essential accessories every marriage usually needs.</p>
+        <div id="accessories" class="checklist-grid"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Marriage Event Planner</h2>
+        <p>Common wedding events and when to execute them.</p>
+        <div id="eventsTimeline" class="timeline"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built for Bidar city wedding planning. Update data anytime in <code>app.js</code>.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
